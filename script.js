@@ -176,7 +176,6 @@ document.addEventListener('mousemove', (e) => {
   HOVERED_BLOCK = vec2d(e.clientX / BLOCK_SIZE, e.clientY / BLOCK_SIZE).snapToInt()
 
   if (!HOVERED_BLOCK.equals(prevHovered)) {
-    console.log('new block')
     updateBlocks()
   }
 })
